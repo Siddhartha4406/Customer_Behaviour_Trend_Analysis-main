@@ -23,7 +23,7 @@ In this project, I explored shopping data to identify useful patterns and turn t
 
 ## Tools and Technologies
 
-- **Python:** Pandas, NumPy, SQLAlchemy, OpenPyXL
+- **Python:** Pandas, SQLAlchemy
 - **PostgreSQL**
 - **SQL**
 - **Power BI**
@@ -54,41 +54,34 @@ The cleaned data was imported into PostgreSQL using SQLAlchemy. PostgreSQL was u
 
 ### 3. SQL Analysis
 
-I used SQL to explore different aspects of customer and product performance, including:
+I wrote 10 SQL queries covering:
 
-- Revenue by gender and product category.
-- Top-selling products.
-- Average purchase value.
-- Discount usage.
-- Subscription impact.
-- Customer segments and high-value customers.
-- Shipping preferences.
-- Payment method distribution.
-- Customer loyalty.
+- Revenue by gender and age group.
+- Discount users who spent at or above the average.
+- Top-rated, most purchased and most discounted products.
+- Spending by shipping type and subscription status.
+- Customer segments and repeat buyers.
 
 ### 4. Power BI Dashboard
 
-I created an interactive Power BI dashboard to make the results easier to explore. It includes views of:
+I created an interactive Power BI dashboard with:
 
-- Revenue by gender.
-- Customers using high-value discounts.
-- Top-rated products.
-- Shipping preferences.
-- Subscription patterns.
-- Customer segments.
-- Business recommendations.
+- Number of customers, average purchase amount and average review rating.
+- Share of customers by subscription status.
+- Revenue and sales by category and age group.
+- Filters for subscription status, gender, category and shipping type.
+
+![Dashboard](Screenshot_Dashboard.png)
 
 ## Key Findings
 
-The analysis highlighted a few patterns in the dataset:
+- Male customers generated more revenue ($157,890) than female customers ($75,191), mainly because there are more of them.
+- 839 customers used a discount and spent at or above the average.
+- Gloves, Sandals and Boots had the highest average ratings, by small margins.
+- Express Shipping purchases averaged about **3.5% more** than Standard ($60.48 vs $58.46).
+- Subscribers did not spend more per purchase ($59.49 vs $59.87) and contributed about 27% of revenue.
 
-- Female customers generated slightly more total revenue than male customers.
-- Customers who used discounts while spending above the average were identified as a potentially valuable segment.
-- Blouses and Dresses had the highest customer ratings.
-- Customers choosing Express Shipping spent approximately **12% more** than customers choosing Standard Shipping.
-- Subscription customers showed higher spending and contributed a large share of overall revenue.
-
-These are patterns observed in this dataset and should be understood in the context of the records analysed.
+These are patterns observed in this dataset and do not show cause and effect.
 
 ## Business Recommendations
 
@@ -105,14 +98,11 @@ Based on the analysis, some possible actions for a retail business are:
 
 ```text
 Customer-Shopping-Behavior-Analysis/
-├── Dataset/
-│   └── customer_shopping_behavior.xlsx
-├── Python/
-│   └── Customer_Shopping_Analysis.ipynb
-├── SQL/
-│   └── PostgreSQL_Queries.sql
-├── PowerBI/
-│   └── Customer_Shopping_Dashboard.pbix
+├── dataset.csv
+├── Customer_behavior_trend_analysis.ipynb
+├── customer_behavior_sql_queries.sql
+├── customer_behavior_dashboard.pbix
+├── Screenshot_Dashboard.png
 └── README.md
 ```
 
@@ -121,14 +111,14 @@ Customer-Shopping-Behavior-Analysis/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Sai123-ux-glitch/Customer-Shopping-Behavior-Analysis.git
+git clone https://github.com/Siddhartha4406/Customer-Shopping-Behavior-Analysis.git
 cd Customer-Shopping-Behavior-Analysis
 ```
 
 ### 2. Install the Python dependencies
 
 ```bash
-pip install pandas numpy sqlalchemy openpyxl jupyter
+pip install pandas sqlalchemy psycopg2-binary jupyter
 ```
 
 ### 3. Start Jupyter Notebook
@@ -137,7 +127,7 @@ pip install pandas numpy sqlalchemy openpyxl jupyter
 jupyter notebook
 ```
 
-Open the analysis notebook and run its cells to prepare the data and load it into PostgreSQL.
+Open the analysis notebook and run its cells to prepare the data and load it into PostgreSQL. Change the CSV path in the first cell to `dataset.csv`.
 
 ### 4. Set up PostgreSQL
 
@@ -157,11 +147,11 @@ database = "customer_behavior"
 
 ### 5. Run the SQL analysis
 
-Open `PostgreSQL_Queries.sql` in your SQL editor and run the queries against the database.
+Open `customer_behavior_sql_queries.sql` in your SQL editor and run the queries against the database.
 
 ### 6. Open the dashboard
 
-Open `Customer_Shopping_Dashboard.pbix` in Power BI Desktop to explore the dashboard.
+Open `customer_behavior_dashboard.pbix` in Power BI Desktop to explore the dashboard.
 
 ## Skills Practised
 
@@ -178,6 +168,12 @@ This project gave me practical experience with:
 
 ## About Me
 
-**Sai Vardhan**
+**Dinesh Siddhartha**
 
-GitHub: [Sai123-ux-glitch](https://github.com/Sai123-ux-glitch)
+I am a 4th-year student at IITP, interested in building a career in the data field, with skills in Machine Learning (ML).
+
+GitHub: [Siddhartha4406](https://github.com/Siddhartha4406)
+
+LinkedIn: [dineshsiddhartha](https://www.linkedin.com/in/dineshsiddhartha/)
+
+Email: dineshsiddhartha1708@gmail.com
